@@ -1,6 +1,6 @@
 # ReimburseRAG · 简历 bullets（诚实版）
 
-> 项目定位：**独立原创的 TypeScript 企业报销 RAG 助手**；这份文档只对应 ReimburseRAG，不要把旧 `Adaptive-rag` 复现仓写成原创。  
+> 项目定位：**独立原创的 TypeScript 企业报销 RAG 助手**；这份文档只对应 ReimburseRAG。  
 > 数字都来自 2026-12-19 本机单次运行，n=22 自建评测、单次；面试被追问要主动说“小样本，不代表线上”。
 
 ## 推荐版本（4 条，按岗位取舍）

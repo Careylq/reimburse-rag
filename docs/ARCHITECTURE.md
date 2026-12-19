@@ -112,7 +112,7 @@ POST /api/chat {message}
 
 - 类型与前端同语言；Node 22 可直接跑；Hono 轻、启动快、适合小 API；`@huggingface/transformers` 让本地 embedding/rerank 能在 Node 内完成。
 - 代价：Node 端 bge-reranker-base 需要下载约 279MB ONNX，首次启动慢；生产可换独立模型服务/ONNX Runtime/GPU 或远程 API。
-- 没有用 Python/不迁移旧项目：数据、代码、评测、UI 全部重新设计实现。
+- 没有用 Python：数据、代码、评测、UI 全部重新设计实现。
 
 ## 10. 规模与下一步
 
