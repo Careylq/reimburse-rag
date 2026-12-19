@@ -1,0 +1,38 @@
+
+> reimburse-rag@0.1.0 eval
+> tsx eval/run.ts
+
+[eval] n=22 | docs=9 chunks=30 | llm=deepseek | embedding=local | reranker=local
+  01/22 d01 route:OK cited=[] kw=OK 0ms
+  02/22 d02 route:OK cited=[] kw=OK 0ms
+  03/22 r01 route:OK cited=[] kw=OK 0ms
+  04/22 r02 route:OK cited=[] kw=OK 0ms
+  05/22 r03 route:OK cited=[] kw=OK 0ms
+  06/22 s01 route:OK cited=[hotel-lodging,travel-transport,meals-allowance] kw=OK 1098ms
+  07/22 s02 route:OK cited=[meals-allowance,client-entertainment,hotel-lodging] kw=OK 1624ms
+  08/22 s03 route:OK cited=[client-entertainment,approval-limits,hotel-lodging] kw=OK 646ms
+  09/22 s04 route:OK cited=[reimbursement-process,approval-limits,advance-loan,invoices-receipts] kw=OK 1816ms
+  10/22 s05 route:OK cited=[travel-transport,hotel-lodging] kw=OK 869ms
+  11/22 s06 route:OK cited=[invoices-receipts,travel-transport,client-entertainment] kw=OK 1166ms
+  12/22 s07 route:OK cited=[advance-loan,travel-transport,hotel-lodging] kw=OK 647ms
+  13/22 s08 route:OK cited=[approval-limits,procurement,client-entertainment] kw=OK 856ms
+  14/22 m01 route:OK cited=[meals-allowance,hotel-lodging,client-entertainment,travel-transport] kw=OK 1949ms
+  15/22 m02 route:OK cited=[approval-limits,client-entertainment,travel-transport] kw=OK 2467ms
+  16/22 m03 route:OK cited=[invoices-receipts,client-entertainment,hotel-lodging,travel-transport,reimbursement-process] kw=OK 2070ms
+  17/22 m04 route:OK cited=[approval-limits,procurement,client-entertainment] kw=OK 2319ms
+  18/22 c01 route:OK cited=[travel-transport,hotel-lodging,meals-allowance,invoices-receipts] kw=OK 1ms
+  19/22 c02 route:OK cited=[client-entertainment] kw=OK 0ms
+  20/22 c03 route:OK cited=[travel-transport,hotel-lodging,meals-allowance,invoices-receipts] kw=OK 0ms
+  21/22 c04 route:OK cited=[travel-transport,hotel-lodging,meals-allowance,invoices-receipts] kw=OK 0ms
+  22/22 c05 route:OK cited=[] kw=OK 0ms
+
+=== Summary ===
+route accuracy      : 22/22 = 100.00%
+refusal accuracy    : 22/22 = 100.00%
+citation any doc    : 16/16 = 100.00%
+citation all docs   : 16/16 = 100.00%
+keyword hit         : 22/22 = 100.00%
+hard pass           : 22/22 = 100.00%
+latency ms          : mean=796.84 p50=645.56 p90=2069.78 max=2467.47
+total tokens        : 9508
+report              : eval/reports/latest.json

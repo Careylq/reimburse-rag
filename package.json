@@ -1,0 +1,26 @@
+{
+  "name": "reimburse-rag",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "ReimburseRAG — 企业报销政策 RAG 助手（TypeScript 独立实现）",
+  "scripts": {
+    "dev": "tsx src/server.ts",
+    "start": "tsx src/server.ts",
+    "test": "vitest run",
+    "eval": "tsx eval/run.ts",
+    "demo": "tsx scripts/demo.ts",
+    "check": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@hono/node-server": "^2.1.13",
+    "@huggingface/transformers": "^4.3.2",
+    "hono": "^5.0.3"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}

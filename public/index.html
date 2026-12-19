@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ReimburseRAG · 企业报销政策助手</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="brand-mark">R</div>
+          <div>
+            <div class="brand-name">ReimburseRAG</div>
+            <div class="brand-sub">企业报销政策 · TypeScript RAG</div>
+          </div>
+        </div>
+        <div class="side-block">
+          <div class="side-label">它是什么</div>
+          <p>
+            一个独立实现的 TypeScript RAG 演示：9 份公司制度，本地 hybrid 检索 + rerank，引用可追溯，并能读取报销单逐项核算。
+          </p>
+        </div>
+        <div class="side-block">
+          <div class="side-label">可以试这些</div>
+          <div id="samples" class="samples"></div>
+        </div>
+        <div class="side-block side-foot">
+          <div class="side-label">边界</div>
+          <p>
+            示例制度与报销单均为虚构数据；不连接真实财务系统。结果用于演示，不构成财务意见。
+          </p>
+          <p class="mono">v0.1 · TypeScript · Hono · bge-small-zh / bge-reranker-base</p>
+        </div>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <div>
+            <h1>报销政策问答</h1>
+            <p class="sub">先查制度，再给引用；遇到报销单，走工具核算。</p>
+          </div>
+          <div class="status" id="status">
+            <span class="dot"></span>
+            <span id="statusText">连接中…</span>
+          </div>
+        </header>
+
+        <section id="chat" class="chat" aria-live="polite"></section>
+
+        <form id="composer" class="composer">
+          <textarea
+            id="input"
+            rows="2"
+            maxlength="1000"
+            placeholder="例如：上海出差住宿和餐补标准分别是多少？ / CLM-1001 能报多少？"
+            aria-label="输入问题"
+          ></textarea>
+          <button id="send" type="submit">
+            <span class="send-label">发送</span>
+            <span class="send-arrow">↑</span>
+          </button>
+        </form>
+        <div class="hint">Enter 发送 · Shift + Enter 换行 · 每次请求返回 route / citations / trace_id</div>
+      </main>
+    </div>
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>

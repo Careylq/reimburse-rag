@@ -1,0 +1,67 @@
+[
+  {
+    "id": "CLM-1001",
+    "employee": { "id": "E1001", "name": "张伟", "department": "销售部" },
+    "purpose": "上海客户拜访",
+    "trip": { "city": "上海", "cityTier": "tier1", "startDate": "2026-11-10", "endDate": "2026-11-12" },
+    "submittedAt": "2026-11-28",
+    "status": "submitted",
+    "preApproved": true,
+    "items": [
+      { "type": "train", "description": "往返高铁二等座", "amount": 1106, "receipt": true, "invoiceTitle": "company" },
+      { "type": "hotel", "description": "上海酒店 3 晚", "amount": 2040, "nights": 3, "receipt": true, "invoiceTitle": "company" },
+      { "type": "meal", "description": "差旅餐补 3 天", "amount": 450, "days": 3 },
+      { "type": "local_transport", "description": "市内打车", "amount": 180, "receipt": true, "invoiceTitle": "company" }
+    ],
+    "entertainment": null
+  },
+  {
+    "id": "CLM-1002",
+    "employee": { "id": "E1002", "name": "李娜", "department": "市场部" },
+    "purpose": "客户项目沟通招待",
+    "trip": { "city": "上海", "cityTier": "tier1", "startDate": "2026-11-18", "endDate": "2026-11-18" },
+    "submittedAt": "2026-11-25",
+    "status": "submitted",
+    "preApproved": true,
+    "items": [],
+    "entertainment": {
+      "purpose": "客户项目沟通",
+      "attendees": 4,
+      "amount": 920,
+      "preApproved": true,
+      "invoiceTitle": "company"
+    }
+  },
+  {
+    "id": "CLM-1003",
+    "employee": { "id": "E1003", "name": "王强", "department": "研发部" },
+    "purpose": "成都客户现场支持",
+    "trip": { "city": "成都", "cityTier": "newtier1", "startDate": "2026-11-20", "endDate": "2026-11-21" },
+    "submittedAt": "2026-12-05",
+    "status": "submitted",
+    "preApproved": true,
+    "items": [
+      { "type": "train", "description": "往返高铁二等座", "amount": 1040, "receipt": true, "invoiceTitle": "company" },
+      { "type": "hotel", "description": "成都酒店 2 晚", "amount": 840, "nights": 2, "receipt": true, "invoiceTitle": "company" },
+      { "type": "meal", "description": "差旅餐补 2 天", "amount": 240, "days": 2 },
+      { "type": "local_transport", "description": "市内打车（个人抬头发票）", "amount": 158, "receipt": true, "invoiceTitle": "personal" }
+    ],
+    "entertainment": null
+  },
+  {
+    "id": "CLM-1004",
+    "employee": { "id": "E1004", "name": "陈晨", "department": "运营部" },
+    "purpose": "北京展会支持",
+    "trip": { "city": "北京", "cityTier": "tier1", "startDate": "2026-11-07", "endDate": "2026-11-08" },
+    "submittedAt": "2026-11-18",
+    "status": "submitted",
+    "preApproved": true,
+    "items": [
+      { "type": "train", "description": "往返高铁二等座", "amount": 1240, "receipt": true, "invoiceTitle": "company" },
+      { "type": "hotel", "description": "北京酒店 1 晚", "amount": 600, "nights": 1, "receipt": true, "invoiceTitle": "company" },
+      { "type": "meal", "description": "差旅餐补 2 天", "amount": 300, "days": 2 },
+      { "type": "local_transport", "description": "市内打车", "amount": 80, "receipt": true, "invoiceTitle": "company" }
+    ],
+    "entertainment": null
+  }
+]

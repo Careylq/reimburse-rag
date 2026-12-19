@@ -1,0 +1,17 @@
+
+> reimburse-rag@0.1.0 test
+> vitest run
+
+
+ RUN  v5.1.2 /Users/echolu/Desktop/日常实习/ReimburseRAG
+
+ ✓ tests/claims.test.ts (5 tests) 2ms
+ ✓ tests/router.test.ts (13 tests) 4ms
+ ✓ tests/retrieval.test.ts (4 tests) 12ms
+ ✓ tests/engine.test.ts (6 tests) 13ms
+
+ Test Files  4 passed (4)
+      Tests  28 passed (28)
+   Start at  11:42:18
+   Duration  98ms (tests 35%, import 35%, transform 23%, worker 7%)
+
