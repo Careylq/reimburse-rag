@@ -1,7 +1,8 @@
 # ReimburseRAG
 
 > **企业报销政策 RAG 助手** · 独立编写的 TypeScript 实现  
-> 9 份虚构公司制度 · 30 个切片 · BM25 + 稠密向量 + RRF + Cross-Encoder 精排 · 引用可追溯 · 报销单逐项核算 · 22 条端到端评测
+> 9 份虚构公司制度 · 30 个切片 · BM25 + 稠密向量 + RRF + Cross-Encoder 精排 · 引用可追溯 · 报销单逐项核算 · 22 条端到端评测  
+> GitHub: https://github.com/Careylq/reimburse-rag
 
 ReimburseRAG 是一个可运行、可演示的 TypeScript RAG 项目：它可以回答公司差旅、住宿、餐补、发票、业务招待、采购、借款等制度问题，也可以读取示例报销单（`CLM-1001` ~ `CLM-1004`），按规则逐项计算可报销金额、差额和政策依据。
 
